@@ -14,7 +14,7 @@ Built as a fork and adaptation of the Moon pipeline (`badapple_moon` and `cuda/m
 
 - **Search corpus:** `1,687,172` indexed thumbnails across iNaturalist, AntWeb, Harvard MCZ, and Smithsonian NMNH
 - **Timeline (`--dedup-l1 0`):** `6,955` frames (`3m 52s` at `29.97` fps) matched to `4,614` unique high-resolution ant photographs
-- **Taxonomic & geographic reach:** `1,162` species across `195` genera from `193` countries/territories and `2,326` photographers/contributors
+- **Taxonomic & geographic reach:** `1,162` species across `195` genera from `146` countries/territories and `2,326` photographers/contributors
 - **Final 4K render (`--resolution 4k --main-mode grayscale-stretch --preset medium --crf 18`):** `3840x2160`, `1,493.39 MB`, rendered in `40m 26s`
 - **Published YouTube video & credits:** Watch at [https://youtu.be/YldhozzW97s](https://youtu.be/YldhozzW97s) — complete per-image attributions for every photograph used in that video are in [`CREDITS.txt`](CREDITS.txt)
 
